@@ -1,0 +1,40 @@
+# macOS
+.DS_Store
+desktop.ini
+Thumbs.db
+*.tmp
+~$*
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+.env.*
+!.env.example
+*.key
+credentials.*
+secrets.*
+
+# AI agent local settings
+.claude/
+.codex/
+
+# Dependencies
+node_modules/
+package-lock.json
+.venv/
+venv/
+__pycache__/
+
+# Build outputs
+dist/
+build/
+out/
+.cache/
+coverage/
+
+# Editor
+.idea/
+.vscode/
